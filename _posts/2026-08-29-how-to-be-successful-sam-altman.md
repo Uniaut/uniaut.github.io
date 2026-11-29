@@ -3,7 +3,7 @@ layout: post
 title: "How to be Successful - Sam Altman"
 date: 2026-08-29 00:00:00 +0900
 categories: [자기계발]
-description: "샘 알트만의 'How to Be Successful' 전문 번역. 복리 성장, 자기 확신, 독립적 사고 등 아웃라이어로서의 성공을 이루기 위한 13가지 원칙을 원문과 함께 정리했습니다."
+description: "샘 알트만의 'How to Be Successful' 전문 번역. 복리 성장, 자기 확신, 독립적 사고 등 아웃라이어로서의 성공을 이루기 위한 13가지 원칙을 원문과 함께 정리."
 ---
 
 <iframe src="/assets/dual-pendulum-embed.html" style="width: 100%; height: 380px; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; margin-bottom: 1.5rem; display: block;" title="Dual Pendulum Chaos Simulation"></iframe>

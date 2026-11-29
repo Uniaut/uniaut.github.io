@@ -3,7 +3,7 @@ layout: post
 title: "mac mini openclaw 따위로 절대 만족하지 않을 것이다"
 date: 2026-02-09 00:00:00 +0900
 categories: []
-description: "Jordi Visser의 AI 인프라 및 OpenClaw 관련 트윗 스레드를 조목조목 뜯어보며, 자극적인 FOMO 내러티브 뒤에 가려진 논리적 허점을 비판적으로 검토합니다."
+description: "Jordi Visser의 AI 인프라·OpenClaw 트윗 스레드 분석. 자극적인 FOMO 내러티브 뒤에 가려진 논리적 허점을 반박."
 ---
 
 [Jordi Visser on Twitter / X](https://x.com/jvisserlabs/status/2017650319967268973)
