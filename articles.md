@@ -21,7 +21,9 @@ permalink: /articles.html
                             {{ post.title }}
                         </h2>
                         <p class="text-gray-500 leading-relaxed max-w-2xl pt-1">
-                            {% if post.excerpt %}
+                            {% if post.description %}
+                                {{ post.description }}
+                            {% elsif post.excerpt %}
                                 {{ post.excerpt | strip_html | truncate: 200 }}
                             {% else %}
                                 {{ post.content | strip_html | truncate: 200 }}
