@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 독서 연말결산</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+KR:wght@300;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./books-data.js" defer></script>
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <!-- Subtle lithographic grain overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Fixed Background Exhibition Table Stage (Revealed ONLY through #stack-chapter window) -->
+  <div class="table-stage" id="table-stage" aria-hidden="true">
+    <div class="table-stage__backdrop">
+      <div class="table-stage__spotlight"></div>
+      <div class="arch-grid">
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="table-scene">
+      <div class="table-note-wrap">
+        <div class="table-note" id="table-note"></div>
+      </div>
+
+      <div class="table-lower">
+        <div class="table-stacks" id="table-stacks">
+          <!-- Populated by main.js: 읽은 책 (14권) / 부분적으로 읽은 책 (4권) / 사놓고 못 읽은 책 (placeholder) -->
+        </div>
+
+        <div class="table-surface">
+          <div class="table-surface__top"></div>
+          <div class="table-surface__edge"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimalist right-edge Swiss vertical progress rail -->
+  <aside class="swiss-rail" id="swiss-rail" aria-label="Reading progress">
+    <span class="swiss-rail__counter" id="rail-counter">00 / 18</span>
+    <div class="swiss-rail__track-wrap" id="rail-track-wrap">
+      <div class="swiss-rail__track">
+        <div class="swiss-rail__fill" id="rail-fill"></div>
+        <div class="swiss-rail__pin" id="rail-pin" aria-hidden="true"></div>
+      </div>
+    </div>
+    <span class="swiss-rail__month" id="rail-month">2026</span>
+  </aside>
+
+  <main id="top" class="page-main">
+    <!-- INTRO CHAPTER -->
+    <section class="chapter chapter--intro" id="intro-chapter" aria-labelledby="intro-heading">
+      <div class="arch-grid" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="chapter__frame">
+        <div class="chapter__center">
+          <h1 class="display-title" id="intro-heading">
+            <span class="display-title__year">2026</span>
+            <span class="display-title__kr" id="intro-title">2026 독서 연말결산</span>
+          </h1>
+
+          <p class="intro-credit" id="intro-credit">read / reviewed by Geonwoo Choi</p>
+
+          <div class="hairline-ornament" aria-hidden="true">
+            <span class="hairline-ornament__line"></span>
+            <span class="hairline-ornament__diamond"></span>
+            <span class="hairline-ornament__line"></span>
+          </div>
+
+          <div class="slot-subcopy-group" id="intro-body">
+            <p class="slot-subcopy">2026년, 제가 읽은 책을 소개하는 시간을 가져보겠습니다.</p>
+            <p class="slot-subcopy">그냥 읽고 기록한 것 뿐, 추천하는 것이 아님을 밝힙니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOK STACK WINDOW CHAPTER (Transparent cutout revealing fixed #table-stage) -->
+    <section class="stack-window" id="stack-chapter" aria-label="2026 책 더미 전시">
+      <span class="stack-window__rule stack-window__rule--top" aria-hidden="true"></span>
+      <span class="stack-window__rule stack-window__rule--bottom" aria-hidden="true"></span>
+    </section>
+
+    <!-- CHAPTER 1 DIVIDER (Title only, centered) -->
+    <section class="chapter chapter--divider" id="chapter-1" aria-labelledby="chapter-1-heading">
+      <h2 class="chapter-divider__title" id="chapter-1-heading">Chapter 1 - 읽은 책들</h2>
+    </section>
+
+    <!-- CHAPTER 1: COMPLETED BOOKS (Book 1 ~ Book 14) -->
+    <div id="books-read-root" class="books-root" aria-label="Chapter 1 - 읽은 책들"></div>
+
+    <!-- CHAPTER 2 DIVIDER (Title only, centered) -->
+    <section class="chapter chapter--divider" id="chapter-2" aria-labelledby="chapter-2-heading">
+      <h2 class="chapter-divider__title" id="chapter-2-heading">Chapter 2 - 부분적으로 읽은 책들</h2>
+    </section>
+
+    <!-- CHAPTER 2: PARTIALLY READ BOOKS (Book 15 ~ Book 18) -->
+    <div id="books-partial-root" class="books-root" aria-label="Chapter 2 - 부분적으로 읽은 책들"></div>
+
+    <!-- OUTRO CHAPTER -->
+    <section class="chapter chapter--outro" id="outro-chapter" aria-label="2026 독서 연말결산 마무리">
+      <div class="arch-grid" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="chapter__frame">
+        <div class="outro-layout">
+          <div class="outro-awards" id="outro-awards"></div>
+
+          <div class="hairline-ornament" aria-hidden="true">
+            <span class="hairline-ornament__line"></span>
+            <span class="hairline-ornament__diamond"></span>
+            <span class="hairline-ornament__line"></span>
+          </div>
+
+          <div class="outro-closing">
+            <p class="outro-closing__text" id="outro-closing">2027년도 많이 읽고, 재밌게 읽자!</p>
+            <p class="outro-closing__end" id="outro-end">-끝-</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
